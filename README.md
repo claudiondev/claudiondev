@@ -24,10 +24,7 @@ Construo sistemas completos: API REST segura em Java e Spring Boot, interface em
 ## Stack
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,nestjs,react,ts,js,vite,tailwind,postgres,mysql,prisma,docker,githubactions,git,vercel&theme=light&perline=15&v=2" />
-  <img src="https://skillicons.dev/icons?i=java,spring,nestjs,react,ts,js,vite,tailwind,postgres,mysql,prisma,docker,githubactions,git,vercel&theme=dark&perline=15&v=2" alt="Java, Spring Boot, NestJS, React, TypeScript, JavaScript, Vite, Tailwind CSS, PostgreSQL, MySQL, Prisma, Docker, GitHub Actions, Git, Vercel" />
-</picture>
+<img src="https://raw.githubusercontent.com/claudiondev/claudiondev/main/assets/stack.svg" width="640" alt="Java, Spring Boot, NestJS, React, TypeScript, JavaScript, Vite, Tailwind CSS, PostgreSQL, MySQL, Prisma, Docker, GitHub Actions, Git, Vercel" />
 </div>
 
 <br>
